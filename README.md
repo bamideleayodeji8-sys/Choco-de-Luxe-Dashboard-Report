@@ -58,7 +58,8 @@ Insights Derived:
 
 # Visualisation
 Screenshoot  of dashboard
-![Dashboard Preview](https://github.com/bamideleayodeji8-sys/Choco-de-Luxe-Dashboard-Report/blob/main/Excel%20Dashboard.png)
+https://github.com/bamideleayodeji8-sys/Choco-de-Luxe-Dashboard-Report/blob/main/Excel%20Dashboard.png
+
 
 # Key Findings
   1. Overall Performance:
